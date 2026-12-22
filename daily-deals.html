@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Daily Deals | Frida Sol, Palm Beach</title>
-<meta name="description" content="Sunsets, Thursdays to Sundays 2 to 5pm.">
+<title>Daily Deals | Taco Tuesday, Nacho Wednesday &amp; Sol Specials | Frida Sol, Palm Beach</title>
+<meta name="description" content="Taco Tuesday, Nacho Wednesday and Sol Specials at Frida Sol, Palm Beach.">
 <link rel="canonical" href="https://www.fridasol.com.au/">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
@@ -551,6 +551,53 @@ body.ready .hero-bg img{animation:kb 18s ease-out both}
 .pg-gift h1{margin-top:18px}
 @media (max-width:760px){.sunset{grid-template-columns:1fr;gap:32px}.sunset img{height:300px;object-fit:cover;object-position:50% 65%}}
 </style>
+<style>
+.deal-row{display:grid;grid-template-columns:320px 1fr;gap:48px;align-items:center;margin-bottom:56px}
+.deal-row.rev{grid-template-columns:1fr 320px}
+.deal-row.rev img{order:2}
+.deal-row img{width:100%;height:320px;object-fit:cover}
+.deal-row h1{margin:14px 0}
+.deal-row p{max-width:46ch}
+@media (max-width:760px){.deal-row,.deal-row.rev{grid-template-columns:1fr}.deal-row.rev img{order:0}.deal-row img{height:220px}}
+</style>
+<style id="pages2">
+.pg .w2{max-width:1000px;margin:0 auto}
+.banner{position:relative;margin:0 calc(var(--g) * -1);height:clamp(190px,26vw,300px);display:grid;place-items:center;overflow:hidden;background:#d9c9b4}
+.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner::after{content:"";position:absolute;inset:0;background:rgba(255,255,255,.58)}
+.banner h1{position:relative;z-index:1;margin:0;font-family:var(--display);font-weight:700;font-size:clamp(3.6rem,10vw,8rem);line-height:.9;text-transform:uppercase;color:var(--ink)}
+.dl{padding:clamp(48px,8vh,84px) 0;border-bottom:1px solid var(--line);text-align:center}
+.dl:last-of-type{border-bottom:0}
+.dl-title{font-family:var(--display);font-weight:700;font-size:clamp(2.6rem,6vw,4.6rem);line-height:.95;text-transform:uppercase;margin:0 0 clamp(24px,4vh,40px)}
+.dl-row{display:grid;align-items:center;gap:clamp(20px,4vw,48px)}
+.dl-row.three{grid-template-columns:1fr 1.1fr 1fr}
+.dl-row.two{grid-template-columns:1fr 1.2fr}
+.dl-row img{width:100%;height:clamp(240px,30vw,360px);object-fit:cover;display:block}
+.dl-row.two img{max-width:320px;justify-self:end;height:auto;aspect-ratio:1}
+.dl-copy p{font-size:clamp(1.05rem,1.6vw,1.3rem);line-height:1.75;margin:0}
+.dl-note{margin-top:22px!important;font-size:.9rem!important;letter-spacing:.08em;color:var(--ink-2)}
+.dl-flyer{display:block;width:100%;max-width:440px;height:auto;margin:clamp(22px,4vh,36px) auto 0}
+.gc-hero{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(28px,5vh,56px) 0}
+.gc-hero img{width:100%;height:clamp(280px,34vw,400px);object-fit:cover;display:block}
+.gc-hero h1{margin:0 0 12px;font-family:var(--display);font-weight:700;font-size:clamp(3.6rem,10vw,8rem);line-height:.9;text-transform:uppercase}
+.gc-hero p{max-width:44ch}
+.gc-frame{border-top:1px solid var(--ink);padding-top:28px}
+.gc-frame iframe{display:block;width:100%;height:860px;border:0;background:#fff}
+.gc-fallback{margin:18px 0 0;font-size:.9rem;color:var(--ink-2)}
+.crafted-wrap{display:flex;justify-content:center;padding:26px 0 10px;border-top:1px solid var(--line);margin-top:20px}
+.crafted{display:inline-flex;align-items:center;gap:14px;font-family:var(--ui);font-size:.7rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-2)}
+.crafted img{height:48px;width:auto;display:block;transition:transform .5s var(--ease)}
+.crafted:hover img,.crafted:focus-visible img{transform:rotate(-8deg) scale(1.08)}
+@media (max-width:900px){.crafted-wrap{padding-bottom:96px}.crafted{margin-right:56px}}
+@media (max-width:760px){
+  .dl-row.three,.dl-row.two{grid-template-columns:1fr}
+  .dl-row.two img{justify-self:center;max-width:100%}
+  .dl-row.three img:last-child{order:3}
+  .gc-hero{grid-template-columns:1fr}
+  .gc-hero img{height:260px}
+  .gc-frame iframe{height:980px}
+}
+</style>
 </head>
 <body class="ready">
 <header class="nav">
@@ -590,20 +637,33 @@ body.ready .hero-bg img{animation:kb 18s ease-out both}
 
 <main class="pg" id="page">
   <div class="back">
-    <a class="btn ghost" href="index.html#specials"><span class="label">← Back</span></a>
+    <a class="btn ghost" href="index.html" onclick="if(history.length>1&&document.referrer){history.back();return false}"><span class="label">← Back</span></a>
     <a class="btn ghost" href="index.html"><span class="label">Home</span></a>
   </div>
-  <section class="pg-deals" id="deals"><div class="wrap sunset">
-    <div>
-      <p class="eyebrow">Daily Deals · Sunsets</p>
-      <h1 class="h2">Sunsets<br>2 – 5pm</h1>
-      <p>Thursdays – Sundays</p>
-      <ul class="sp-list"><li><span>Corona Buckets</span><i></i><b>$25</b></li><li><span>Frozen Margaritas</span><i></i><b>$12</b></li><li><span>House Tap Beer / Wine</span><i></i><b>$6</b></li><li><span>Trio Mexicana Dips</span><i></i><b>$15</b></li></ul>
+  <div class="banner"><img src="assets/thatch.webp" alt="" width="1000" height="1500"><h1>Daily Deals</h1></div>
+  <div class="w2">
+  <section class="dl" id="taco-tuesday">
+    <h2 class="dl-title">TACO TUESDAY</h2>
+    <div class="dl-row three">
+      <img src="assets/taco.webp" alt="Plated tacos" loading="lazy">
+      <div class="dl-copy"><p>Every Tuesday enjoy $6 classic Tacos and $20 jugs of sangria.<br>Bookings are essential.<br>12pm until late</p><p class="dl-note">*Dine in only</p></div>
+      <img src="assets/sangria.webp" alt="Sangria" loading="lazy">
     </div>
-    <img src="assets/sunset-dips.webp" width="248" height="528" alt="Corn chips with Mexican dips">
-  </div></section>
+  </section>
+  <section class="dl" id="nacho-wednesday">
+    <h2 class="dl-title">NACHO WEDNESDAY</h2>
+    <div class="dl-row two">
+      <img src="assets/nacho-wednesday.webp" alt="Nachos on a stone table with rosé" width="309" height="307" loading="lazy">
+      <div class="dl-copy"><p>Every Wednesday evening<br>enjoy $15 Nachos.<br>Open from 12pm- late<br>Bookings are Essential.</p><p class="dl-note">*Dine in only</p></div>
+    </div>
+  </section>
+  <section class="dl" id="sol-specials">
+    <h2 class="dl-title">SOL SPECIALS | 2PM–5PM</h2>
+    <img class="dl-flyer" src="assets/sol-specials-everyday.webp" alt="Sol Specials every day 2pm to 5pm: Classic Marg $15, Coconut Marg $15, Frozen Marg $12, Great Northern $6" width="1080" height="1920" loading="lazy">
+  </section>
+  </div>
   <div class="back">
-    <a class="btn ghost" href="index.html#specials"><span class="label">← Back</span></a>
+    <a class="btn ghost" href="index.html" onclick="if(history.length>1&&document.referrer){history.back();return false}"><span class="label">← Back</span></a>
     <a class="btn ghost" href="index.html"><span class="label">Home</span></a>
   </div>
   <footer>
@@ -621,6 +681,7 @@ body.ready .hero-bg img{animation:kb 18s ease-out both}
         <li><a class="link" href="https://www.instagram.com/fridasolpalmbeach/?hl=en" target="_blank" rel="noopener">Instagram</a></li></ul></div>
     </div>
     <div class="ft-bottom"><span>© 2018–2026 Frida Sol</span><span>*Reservations Recommended · *10% Saturday + Sunday surcharge applies</span><span><a class="link" href="#page">Back to top ↑</a></span></div>
+    <div class="crafted-wrap"><a class="crafted" href="https://www.instagram.com/buildwithakashhans/" target="_blank" rel="noopener" aria-label="Crafted by Vainqueur Agency (opens Instagram)"><span>Crafted by Vainqueur Agency</span><img src="assets/vainqueur-seal.png" alt="Vainqueur Agency seal" width="50" height="48"></a></div>
   </footer>
 </main>
 <nav class="actbar" aria-label="Quick actions"><a href="https://bookings.nowbookit.com/?accountid=d85c45c8-46cb-49cd-8e37-255145c4281b&amp;venueid=1465&amp;theme=light&amp;colors=hex,795548" target="_blank" rel="noopener" class="book">Book a table</a><a href="tel:0755257437">Call</a><a href="https://maps.google.com/?q=1176+Gold+Coast+Highway+Palm+Beach+QLD+4221" target="_blank" rel="noopener">Directions</a></nav>
