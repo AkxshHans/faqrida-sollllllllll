@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "name": "Frida Sol — Design DNA (v2, real-photography editorial)",
+    "sources": ["frida-sol2.png (logo)", "current fridasol.com.au header screenshot", "16 venue photos (078A92xx–93xx)", "Esterházy KLIMT reference DNA (layout + motion)"],
+    "colors_measured": "k-means on screenshot + logo (alpha>200 pixels); booking-widget brand colour taken from the client's own NowBookIt link (colors=hex,795548)"
+  },
+  "design_system": {
+    "color": {
+      "surface": { "background": "#FFFFFF", "background_soft": "#FBF8F4", "note": "Pure white per client; #FBF8F4 (measured from current site) only for form fields / quiet panels" },
+      "primary": { "hex": "#141212", "usage": "All text, buttons, hairlines" },
+      "secondary": { "hex": "#373435", "usage": "Logo ink (measured) — wordmark and loader" },
+      "accent": { "hex": "#795548", "usage": "Client's booking-widget brown — hover states, focus rings, tiny markers only" },
+      "neutral": { "scale": ["#FFFFFF", "#FBF8F4", "#EAE6E1", "#9A948E", "#5B5652", "#373435", "#141212"], "usage": "Light → dark; text uses the dark end on white" },
+      "imagery_palette_note": "Colour comes only from the photographs: cactus green, palm-thatch tan, terracotta niche, passionfruit yellow, sangria red.",
+      "measured_palette": [
+        { "role": "background", "hex": "#FEFEFE", "coverage": 0.25 },
+        { "role": "background_warm", "hex": "#FBF8F4", "coverage": 0.39 },
+        { "role": "cream", "hex": "#FAF2E8", "coverage": 0.18 },
+        { "role": "sand", "hex": "#F4E8D8", "coverage": 0.12 },
+        { "role": "text", "hex": "#373435", "coverage": 1.0, "source": "logo" }
+      ],
+      "measurement": { "method": "k-means k=5, 15 iterations, every 3rd opaque pixel" }
+    },
+    "typography": {
+      "display": { "family": "Amatic SC", "source": "client logo + current site hero (exact match)", "weights": [400, 700], "use": "FRIDA SOL wordmark, section headlines, menu list" },
+      "eyebrow": { "family": "Lora", "weight": 700, "letter_spacing": "0.45em", "case": "uppercase", "use": "M O D E R N  M E X I C A N | B A R & T A Q U E R I A style labels (from current site)" },
+      "ui": { "family": "Josefin Sans", "weight": 700, "letter_spacing": "0.22em", "case": "uppercase", "use": "Buttons (MAKE A BOOKING), small labels" },
+      "body": { "family": "Montserrat", "weights": [400, 500], "use": "Navigation and paragraphs (current site nav font)" },
+      "scale": { "hero": "clamp(7rem, 17vw, 20rem)", "h2": "clamp(4rem, 9vw, 10.5rem)", "menu_row": "clamp(3rem, 6.4vw, 7.5rem)", "lead": "1.35rem", "body": "1rem", "label": "0.72rem" }
+    },
+    "spacing": { "base_unit": "8px", "gutter": "clamp(20px, 3.2vw, 60px)", "section_padding": "clamp(110px, 16vh, 200px)", "density": "Airy editorial — one idea per screen" },
+    "layout": { "grid": "12 columns full-bleed", "hero": "FRIDA | portrait photo | SOL on one axis, photo sandwiched between the words", "rhythm": "alternating text-led and image-led sections, one pinned horizontal gallery" },
+    "shape": { "radius": "0 (square, like the client's current MAKE A BOOKING button)", "borders": "1px hairlines rgba(20,18,18,.14)" },
+    "elevation": { "approach": "Flat. No shadows except the floating menu preview image." },
+    "motion": { "easing": "cubic-bezier(.77,0,.18,1) for reveals, cubic-bezier(.22,1,.36,1) for UI", "durations": { "ui": "400ms", "reveal": "1100ms", "page": "1400ms" } }
+  },
+  "design_style": {
+    "mood": "Sun-bleached Tulum courtyard: white render, palm thatch, cactus, candlelit bar",
+    "personality": "Warm, sultry, hand-made, confident",
+    "archetype": "Editorial hospitality (Awwwards site-of-the-day style), photography-first",
+    "anti_ai_rules": ["No generated imagery — only the venue's own photos", "No gradients, glows or emoji ornaments", "Client's real copy, verbatim", "Hand-drawn brand font carries the personality", "Square buttons, hairlines, generous white space"]
+  },
+  "visual_effects": {
+    "overview": { "effect_intensity": "medium", "performance_tier": "light (CSS transforms, clip-path, IntersectionObserver; no WebGL)" },
+    "loader": { "enabled": true, "description": "Logo + photo stack shuffling through the venue, 0–100 counter, sound/silent entry choice, then the card flies (FLIP) into the hero photo" },
+    "scroll_effects": { "enabled": true, "description": "Inertial wheel scrolling, line-by-line text reveals, clip-path image reveals with de-zoom, parallax, pinned horizontal gallery" },
+    "cursor_effects": { "enabled": true, "description": "Small dot cursor; grows over links; menu list shows a floating photo that follows the cursor" },
+    "marquee": { "enabled": true },
+    "audio": { "enabled": true, "description": "Ambient venue music, starts from the entry choice; speaker toggle always visible" },
+    "particles": { "enabled": false }, "shaders": { "enabled": false }, "glassmorphism": { "enabled": false }
+  }
+}
